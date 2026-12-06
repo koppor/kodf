@@ -3,7 +3,7 @@ plugins {
     id("com.diffplug.spotless") version "8.12.0"
     // [impl->adr~open-java-format~1]
     // Adds its formatter as a step of Spotless's java format.
-    id("dev.openjavaformat.java-format") version "21.0.2"
+    id("dev.openjavaformat.java-format") version "21.1.2"
 }
 
 group = "io.github.koppor"
